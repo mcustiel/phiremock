@@ -21,12 +21,12 @@
 	"description" : "A mocker for HTTP and REST services. Full bundle.",
 	"license" : "GPL-3.0-or-later",
 	"require" : {
-		"php" : "^7.2 | ^8.0",
-		"mcustiel/phiremock-server" : "^1.0",
-		"mcustiel/phiremock-client" : "^1.0"
+		"php" : "^8.3",
+		"mcustiel/phiremock-server" : "^3.0",
+		"mcustiel/phiremock-client" : "^3.0"
 	},
 	"suggest": {
-        "guzzlehttp/guzzle": "Provides default http client for phiremock client and server."
+        "guzzlehttp/guzzle": "Provides default http client for phiremock client."
     },
 	"minimum-stability" : "dev",
 	"prefer-stable" : true
